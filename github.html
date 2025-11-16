@@ -1,0 +1,33 @@
+html name=index.html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Пример HTML</title>
+  <style>
+    /* Простейшие стили */
+    body { font-family: Arial, sans-serif; padding: 2rem; background:#f7f7f7; color:#222; }
+    header { background: #4CAF50; color: white; padding: 1rem; border-radius: 6px; }
+    main { margin-top: 1rem; }
+    button { padding: .5rem 1rem; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Привет, HTML!</h1>
+  </header>
+
+  <main>
+    <p>Это простой пример файла HTML. Сохраните этот текст как <strong>index.html</strong> и откройте в браузере.</p>
+    <button id="btn">Нажми меня</button>
+  </main>
+
+  <script>
+    // Простейший JavaScript — по нажатию покажет окно
+    document.getElementById('btn').addEventListener('click', function() {
+      alert('Кнопка нажата!');
+    });
+  </script>
+</body>
+</html>
